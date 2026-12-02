@@ -22,6 +22,10 @@ public class SkeletonArcher : MonoBehaviour
     public LayerMask obstacleLayer;
     public Transform eyesTransform;
 
+    [Header("Juice Effects (Animation Prefabs)")]
+    public GameObject boneEffectPrefab;
+    public Transform hitEffectPoint;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -173,6 +177,7 @@ public class SkeletonArcher : MonoBehaviour
         if (isDead) return;
 
         currentHealth -= damage;
+        SpawnBoneEffect();
 
         if (currentHealth > 0)
         {
@@ -181,6 +186,22 @@ public class SkeletonArcher : MonoBehaviour
         else
         {
             Die();
+        }
+    }
+
+    private void SpawnBoneEffect()
+    {
+        if (boneEffectPrefab == null) return;
+
+        Vector3 pos = hitEffectPoint != null ? hitEffectPoint.position : transform.position;
+        GameObject fx = Instantiate(boneEffectPrefab, pos, Quaternion.identity);
+
+        if (player != null)
+        {
+            bool pushRight = transform.position.x >= player.position.x;
+            Vector3 scale = fx.transform.localScale;
+            scale.x = pushRight ? Mathf.Abs(scale.x) : -Mathf.Abs(scale.x);
+            fx.transform.localScale = scale;
         }
     }
 

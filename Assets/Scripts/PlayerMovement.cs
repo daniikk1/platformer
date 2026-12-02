@@ -15,9 +15,27 @@ public class PlayerMovement : MonoBehaviour
 
     public float jumpForce = 12f;
     private bool isGrounded;
+    private bool wasGrounded;
     public UnityEngine.Transform groundCheck;
     public float checkRadius = 0.2f;
     public LayerMask whatIsGround;
+
+    [Header("Low Health Screen Shake")]
+    public LowHealthCameraShake lowHealthShake;
+
+    [Header("Juice Effects (Animation Prefabs)")]
+    public GameObject jumpEffectPrefab;
+    public GameObject landEffectPrefab;
+    public GameObject walkDustPrefab;
+    public Transform feetEffectPoint;
+    public float walkDustInterval = 0.2f;
+    private float walkDustTimer = 0f;
+
+    [Header("Dissolve Shader")]
+    public float dissolveDelay = 0.6f;
+    public float dissolveDuration = 1.2f;
+    private MaterialPropertyBlock propBlock;
+    private static readonly int DissolveAmountID = Shader.PropertyToID("_DissolveAmount");
 
     public UnityEngine.Transform firePoint;
     public GameObject bulletPrefab;
@@ -37,10 +55,12 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
+        propBlock = new MaterialPropertyBlock();
+        SetDissolve(0f);
+
         currentHealth = maxHealth;
         UpdateHealthUI();
     }
-
 
     public void TakeDamage(int damage)
     {
@@ -53,6 +73,10 @@ public class PlayerMovement : MonoBehaviour
 
         if (currentHealth > 0)
         {
+            if (lowHealthShake != null)
+            {
+                lowHealthShake.SetLowHealthShake(currentHealth == 1);
+            }
 
             if (anim != null) anim.SetTrigger("Hurt");
 
@@ -61,6 +85,10 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
+            if (lowHealthShake != null)
+            {
+                lowHealthShake.SetLowHealthShake(false);
+            }
             Die();
         }
     }
@@ -103,6 +131,11 @@ public class PlayerMovement : MonoBehaviour
 
     void Die()
     {
+        if (lowHealthShake != null)
+        {
+            lowHealthShake.SetLowHealthShake(false);
+        }
+
         if (isDead) return;
         isDead = true;
         AudioManager.Instance?.PlaySFX(AudioManager.Instance.playerDeathClip, false);
@@ -112,10 +145,36 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
         }
 
-
         if (anim != null) anim.SetTrigger("Die");
 
+        StartCoroutine(DissolveRoutine());
         StartCoroutine(RestartLevelAfterDelay(2f));
+    }
+
+    IEnumerator DissolveRoutine()
+    {
+        yield return new WaitForSeconds(dissolveDelay);
+
+        float elapsed = 0f;
+        while (elapsed < dissolveDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / dissolveDuration);
+            SetDissolve(t);
+            yield return null;
+        }
+
+        SetDissolve(1f);
+    }
+
+    private void SetDissolve(float value)
+    {
+        if (spriteRenderer == null) return;
+        if (propBlock == null) propBlock = new MaterialPropertyBlock();
+
+        spriteRenderer.GetPropertyBlock(propBlock);
+        propBlock.SetFloat(DissolveAmountID, value);
+        spriteRenderer.SetPropertyBlock(propBlock);
     }
 
     IEnumerator RestartLevelAfterDelay(float delay)
@@ -128,6 +187,8 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (isDead) return;
+
         keyboardInput = Input.GetAxisRaw("Horizontal");
         float moveInput = keyboardInput != 0 ? keyboardInput : mobileInput;
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
@@ -137,7 +198,27 @@ public class PlayerMovement : MonoBehaviour
         else if (moveInput < 0 && facingRight)
             Flip();
 
+        wasGrounded = isGrounded;
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, whatIsGround);
+
+        if (isGrounded && !wasGrounded)
+        {
+            SpawnEffect(landEffectPrefab, GetFeetPosition());
+        }
+
+        if (isGrounded && Mathf.Abs(moveInput) > 0.1f)
+        {
+            walkDustTimer -= Time.deltaTime;
+            if (walkDustTimer <= 0f)
+            {
+                SpawnEffect(walkDustPrefab, GetFeetPosition());
+                walkDustTimer = walkDustInterval;
+            }
+        }
+        else
+        {
+            walkDustTimer = 0f;
+        }
 
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
@@ -146,7 +227,6 @@ public class PlayerMovement : MonoBehaviour
 
         anim.SetBool("isWalking", moveInput != 0);
     }
-
 
     public void StartMoving(float direction)
     {
@@ -164,8 +244,25 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
             isGrounded = false;
+            wasGrounded = false;
+            SpawnEffect(jumpEffectPrefab, GetFeetPosition());
             AudioManager.Instance?.PlaySFX(AudioManager.Instance.jumpClip);
         }
+    }
+
+    private Vector3 GetFeetPosition()
+    {
+        return feetEffectPoint != null ? feetEffectPoint.position : groundCheck.position;
+    }
+
+    private void SpawnEffect(GameObject prefab, Vector3 position)
+    {
+        if (prefab == null) return;
+
+        GameObject obj = Instantiate(prefab, position, Quaternion.identity);
+        Vector3 scale = obj.transform.localScale;
+        scale.x = facingRight ? Mathf.Abs(scale.x) : -Mathf.Abs(scale.x);
+        obj.transform.localScale = scale;
     }
 
     public void TryAttack()

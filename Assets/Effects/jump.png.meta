@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: c6cbf3f2de6afd743a46b468c6ab9b31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1152276337904774407
+    second: vfx_jump_poof_sheet128_0
+  - first:
+      213: -6262378979857530085
+    second: vfx_jump_poof_sheet128_1
+  - first:
+      213: -6742923996955284746
+    second: vfx_jump_poof_sheet128_2
+  - first:
+      213: -765739309693211896
+    second: vfx_jump_poof_sheet128_3
+  - first:
+      213: -3743455707723167373
+    second: vfx_jump_poof_sheet128_4
+  - first:
+      213: -1940575495099479763
+    second: vfx_jump_poof_sheet128_5
+  - first:
+      213: 2733853100400839054
+    second: vfx_jump_poof_sheet128_6
+  - first:
+      213: 980324234569776553
+    second: vfx_jump_poof_sheet128_7
+  - first:
+      213: -5834815467345553833
+    second: vfx_jump_poof_sheet128_8
+  - first:
+      213: -3239732022044875284
+    second: vfx_jump_poof_sheet128_9
+  - first:
+      213: -8092088109063579697
+    second: vfx_jump_poof_sheet128_10
+  - first:
+      213: 6040545236234881994
+    second: vfx_jump_poof_sheet128_11
+  - first:
+      213: 4724781988798975220
+    second: vfx_jump_poof_sheet128_12
+  - first:
+      213: 2784767110569892888
+    second: vfx_jump_poof_sheet128_13
+  - first:
+      213: -5419648276274408921
+    second: vfx_jump_poof_sheet128_14
+  - first:
+      213: 7865014035591163964
+    second: vfx_jump_poof_sheet128_15
+  - first:
+      213: -3450132318582455423
+    second: vfx_jump_poof_sheet128_16
+  - first:
+      213: -4200297938003248034
+    second: vfx_jump_poof_sheet128_17
+  - first:
+      213: 6373067219099186971
+    second: vfx_jump_poof_sheet128_18
+  - first:
+      213: -1974274639659129703
+    second: vfx_jump_poof_sheet128_19
+  - first:
+      213: -5548470872063122177
+    second: vfx_jump_poof_sheet128_20
+  - first:
+      213: -7902954511558391927
+    second: vfx_jump_poof_sheet128_21
+  - first:
+      213: -6898053413435264165
+    second: vfx_jump_poof_sheet128_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 274
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2191496ca4200f0800000000000000
+      internalID: -1152276337904774407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_1
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 272
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1308b05f7f8719a0800000000000000
+      internalID: -6262378979857530085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_2
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 271
+        width: 54
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fae50ea9525c62a0800000000000000
+      internalID: -6742923996955284746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 271
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bee27a72c8f55f0800000000000000
+      internalID: -765739309693211896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_4
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 146
+        width: 72
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37980c41ed29c0cc0800000000000000
+      internalID: -3743455707723167373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_5
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 166
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2984ca6ed0b115e0800000000000000
+      internalID: -1940575495099479763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_6
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 170
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e890e7509e890f520800000000000000
+      internalID: 2733853100400839054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_7
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 173
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adfc3682bfca9d00800000000000000
+      internalID: 980324234569776553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_8
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 148
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756d9e22f32960fa0800000000000000
+      internalID: -5834815467345553833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_9
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 151
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5ae8a04e82a03d0800000000000000
+      internalID: -3239732022044875284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_10
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 151
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc75a101db023bf80800000000000000
+      internalID: -8092088109063579697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 149
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb457f53e354d350800000000000000
+      internalID: 6040545236234881994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_12
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 151
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcc6839f2cc19140800000000000000
+      internalID: 4724781988798975220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 153
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c95b7ceea75a620800000000000000
+      internalID: 2784767110569892888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_14
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 153
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7221b157b9a89c4b0800000000000000
+      internalID: -5419648276274408921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_15
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 152
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c307fd04894262d60800000000000000
+      internalID: 7865014035591163964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_16
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 154
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1834cc29feaae10d0800000000000000
+      internalID: -3450132318582455423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_17
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 155
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cb28e874b85b5c0800000000000000
+      internalID: -4200297938003248034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_18
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 155
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17f71caedea17850800000000000000
+      internalID: 6373067219099186971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_19
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 155
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9942e06eca7f994e0800000000000000
+      internalID: -1974274639659129703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_20
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 29
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff46310932fdff2b0800000000000000
+      internalID: -5548470872063122177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_21
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 29
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987cd7e4eb0135290800000000000000
+      internalID: -7902954511558391927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_jump_poof_sheet128_22
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 29
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53358ac7f03540a0800000000000000
+      internalID: -6898053413435264165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_jump_poof_sheet128_0: -1152276337904774407
+      vfx_jump_poof_sheet128_1: -6262378979857530085
+      vfx_jump_poof_sheet128_10: -8092088109063579697
+      vfx_jump_poof_sheet128_11: 6040545236234881994
+      vfx_jump_poof_sheet128_12: 4724781988798975220
+      vfx_jump_poof_sheet128_13: 2784767110569892888
+      vfx_jump_poof_sheet128_14: -5419648276274408921
+      vfx_jump_poof_sheet128_15: 7865014035591163964
+      vfx_jump_poof_sheet128_16: -3450132318582455423
+      vfx_jump_poof_sheet128_17: -4200297938003248034
+      vfx_jump_poof_sheet128_18: 6373067219099186971
+      vfx_jump_poof_sheet128_19: -1974274639659129703
+      vfx_jump_poof_sheet128_2: -6742923996955284746
+      vfx_jump_poof_sheet128_20: -5548470872063122177
+      vfx_jump_poof_sheet128_21: -7902954511558391927
+      vfx_jump_poof_sheet128_22: -6898053413435264165
+      vfx_jump_poof_sheet128_3: -765739309693211896
+      vfx_jump_poof_sheet128_4: -3743455707723167373
+      vfx_jump_poof_sheet128_5: -1940575495099479763
+      vfx_jump_poof_sheet128_6: 2733853100400839054
+      vfx_jump_poof_sheet128_7: 980324234569776553
+      vfx_jump_poof_sheet128_8: -5834815467345553833
+      vfx_jump_poof_sheet128_9: -3239732022044875284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 4bdcdd4b2321a4e44b336d829c2d5c3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8439141462559161653
+    second: vfx_landing_poof_sheet_0
+  - first:
+      213: -5383918157776114410
+    second: vfx_landing_poof_sheet_1
+  - first:
+      213: -5920099579421038330
+    second: vfx_landing_poof_sheet_2
+  - first:
+      213: 137892183883771280
+    second: vfx_landing_poof_sheet_3
+  - first:
+      213: -3368926982110754210
+    second: vfx_landing_poof_sheet_4
+  - first:
+      213: -2060207361059288708
+    second: vfx_landing_poof_sheet_5
+  - first:
+      213: -6430746110517858238
+    second: vfx_landing_poof_sheet_6
+  - first:
+      213: 449370933263011551
+    second: vfx_landing_poof_sheet_7
+  - first:
+      213: 6211115783709253708
+    second: vfx_landing_poof_sheet_8
+  - first:
+      213: 1660454236099189432
+    second: vfx_landing_poof_sheet_9
+  - first:
+      213: 2304195724528028134
+    second: vfx_landing_poof_sheet_10
+  - first:
+      213: 4580196156973875695
+    second: vfx_landing_poof_sheet_11
+  - first:
+      213: -1277116137043365073
+    second: vfx_landing_poof_sheet_12
+  - first:
+      213: 5864525686367766080
+    second: vfx_landing_poof_sheet_13
+  - first:
+      213: 2716003253078597700
+    second: vfx_landing_poof_sheet_14
+  - first:
+      213: -780251818141358316
+    second: vfx_landing_poof_sheet_15
+  - first:
+      213: 5102966505721369471
+    second: vfx_landing_poof_sheet_16
+  - first:
+      213: 8640297653549694489
+    second: vfx_landing_poof_sheet_17
+  - first:
+      213: -7255282227244820995
+    second: vfx_landing_poof_sheet_18
+  - first:
+      213: -5287222976987680210
+    second: vfx_landing_poof_sheet_19
+  - first:
+      213: -6234091968548222927
+    second: vfx_landing_poof_sheet_20
+  - first:
+      213: 550377337969354733
+    second: vfx_landing_poof_sheet_21
+  - first:
+      213: -4312225665222434269
+    second: vfx_landing_poof_sheet_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 266
+        width: 67
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc204e26d8522ea80800000000000000
+      internalID: -8439141462559161653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 266
+        width: 79
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61daaf1f5fa7845b0800000000000000
+      internalID: -5383918157776114410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 266
+        width: 90
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6096bad6cc497dda0800000000000000
+      internalID: -5920099579421038330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 266
+        width: 100
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09de1bde534e9e100800000000000000
+      internalID: 137892183883771280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 138
+        width: 106
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a4f0552ca2f31d0800000000000000
+      internalID: -3368926982110754210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 148
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c798a60125ca863e0800000000000000
+      internalID: -2060207361059288708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 146
+        width: 63
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240bbd9eb7661c6a0800000000000000
+      internalID: -6430746110517858238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 150
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde0781ab7c7c3600800000000000000
+      internalID: 449370933263011551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 149
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40efcab5e0523650800000000000000
+      internalID: 6211115783709253708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 149
+        width: 67
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba1c7c845e1b0710800000000000000
+      internalID: 1660454236099189432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 153
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e98775adc52aff10800000000000000
+      internalID: 2304195724528028134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 151
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1890a4320209f30800000000000000
+      internalID: 4580196156973875695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 151
+        width: 69
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f237c9ac3a5c64ee0800000000000000
+      internalID: -1277116137043365073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 153
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046ca184a0bf26150800000000000000
+      internalID: 5864525686367766080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 26
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4402e84919e21b520800000000000000
+      internalID: 2716003253078597700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 27
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417e458fa1dfb25f0800000000000000
+      internalID: -780251818141358316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 26
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f731d32100161d640800000000000000
+      internalID: 5102966505721369471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 32
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e787900f088e770800000000000000
+      internalID: 8640297653549694489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 26
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df51ed3214f005b90800000000000000
+      internalID: -7255282227244820995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 31
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22bd5027b200a6b0800000000000000
+      internalID: -5287222976987680210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 26
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138419d526e0c79a0800000000000000
+      internalID: -6234091968548222927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 32
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7a61ad54553a700800000000000000
+      internalID: 550377337969354733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vfx_landing_poof_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 26
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3222819ca95e724c0800000000000000
+      internalID: -4312225665222434269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vfx_landing_poof_sheet_0: -8439141462559161653
+      vfx_landing_poof_sheet_1: -5383918157776114410
+      vfx_landing_poof_sheet_10: 2304195724528028134
+      vfx_landing_poof_sheet_11: 4580196156973875695
+      vfx_landing_poof_sheet_12: -1277116137043365073
+      vfx_landing_poof_sheet_13: 5864525686367766080
+      vfx_landing_poof_sheet_14: 2716003253078597700
+      vfx_landing_poof_sheet_15: -780251818141358316
+      vfx_landing_poof_sheet_16: 5102966505721369471
+      vfx_landing_poof_sheet_17: 8640297653549694489
+      vfx_landing_poof_sheet_18: -7255282227244820995
+      vfx_landing_poof_sheet_19: -5287222976987680210
+      vfx_landing_poof_sheet_2: -5920099579421038330
+      vfx_landing_poof_sheet_20: -6234091968548222927
+      vfx_landing_poof_sheet_21: 550377337969354733
+      vfx_landing_poof_sheet_22: -4312225665222434269
+      vfx_landing_poof_sheet_3: 137892183883771280
+      vfx_landing_poof_sheet_4: -3368926982110754210
+      vfx_landing_poof_sheet_5: -2060207361059288708
+      vfx_landing_poof_sheet_6: -6430746110517858238
+      vfx_landing_poof_sheet_7: 449370933263011551
+      vfx_landing_poof_sheet_8: 6211115783709253708
+      vfx_landing_poof_sheet_9: 1660454236099189432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

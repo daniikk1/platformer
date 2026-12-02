@@ -20,6 +20,10 @@ public class SimpleEnemy : MonoBehaviour
     public LayerMask obstacleLayer;
     public Transform eyesTransform;
 
+    [Header("Juice Effects (Animation Prefabs)")]
+    public GameObject bloodEffectPrefab;
+    public Transform hitEffectPoint;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -172,14 +176,33 @@ public class SimpleEnemy : MonoBehaviour
         if (isDead) return;
 
         currentHealth -= damage;
+        SpawnBloodEffect();
 
         if (currentHealth > 0)
         {
             if (anim != null) anim.SetTrigger("Hurt");
+            HitStop.Instance?.Trigger(0.05f);
         }
         else
         {
             Die();
+        }
+    }
+
+    private void SpawnBloodEffect()
+    {
+        if (bloodEffectPrefab == null) return;
+
+        Vector3 pos = hitEffectPoint != null ? hitEffectPoint.position : transform.position;
+        GameObject fx = Instantiate(bloodEffectPrefab, pos, Quaternion.identity);
+
+        // Разворачиваем в сторону от игрока, если игрок известен
+        if (player != null)
+        {
+            bool pushRight = transform.position.x >= player.position.x;
+            Vector3 scale = fx.transform.localScale;
+            scale.x = pushRight ? Mathf.Abs(scale.x) : -Mathf.Abs(scale.x);
+            fx.transform.localScale = scale;
         }
     }
 
