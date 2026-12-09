@@ -1,4 +1,4 @@
-# Little Knight
+<img width="1382" height="670" alt="image" src="https://github.com/user-attachments/assets/efe09145-b5e0-41b9-bd74-c0be449c55de" /># Little Knight
 
 2D pixel-art action platformer for Android built in **Unity 6** with **C#**, **URP**, **Shader Graph**, local save system, and **Google AdMob** integration.
 
@@ -27,7 +27,7 @@
 * `Assets/Scripts/` — gameplay, UI, audio, save system, `LevelManager`, `AdManager`, and `PlayerMovement`.
 * `Assets/Scenes/` — main menu and playable levels.
 * `DECISIONS.md` — key architectural, technical, and gameplay decisions.
-* `privacy-policy.html` — privacy policy page published via GitHub Pages: `[https://<username>.github.io/<repo>/privacy-policy.html]`
+* `privacy-policy.html` — privacy policy page published via GitHub Pages: `https://daniikk1.github.io/platformer/privacy-policy.html`
 
 ---
 
@@ -41,5 +41,5 @@
 
 ## Author & Links
 * **Author:** [Даниял / daniikk1]
-* **Privacy Policy:** `[https://<username>.github.io/<repo>/privacy-policy.html]`
-* **Contact:** `[ваш_email@example.com]`
+* **Privacy Policy:** `https://daniikk1.github.io/platformer/privacy-policy.html`
+* **Contact:** `daniyal.khussainov@narxoz.kz`
