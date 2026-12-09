@@ -1,4 +1,4 @@
-# [Название игры]
+# Little Knight
 
 2D pixel-art action platformer for Android built in **Unity 6** with **C#**, **URP**, **Shader Graph**, local save system, and **Google AdMob** integration.
 
