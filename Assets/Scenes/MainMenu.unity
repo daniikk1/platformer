@@ -119,7 +119,7 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &9281227
+--- !u!1 &5273618
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -127,49 +127,42 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9281229}
-  - component: {fileID: 9281228}
+  - component: {fileID: 5273620}
+  - component: {fileID: 5273619}
   m_Layer: 0
-  m_Name: JiuceManager
+  m_Name: AdManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &9281228
+--- !u!114 &5273619
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9281227}
+  m_GameObject: {fileID: 5273618}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1961400b3888a40498f482eabea280f3, type: 3}
+  m_Script: {fileID: 11500000, guid: 167d199580a423e47ad8907e90b11a49, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::JuiceManager
-  cameraTransform: {fileID: 0}
-  defaultShakeDuration: 0.14
-  defaultShakeMagnitude: 0.18
-  defaultHitStopDuration: 0.05
-  flashPropertyName: _FlashAmount
-  flashDuration: 0.12
-  flashStrength: 1
-  shootParticlePrefab: {fileID: 0}
-  hitParticlePrefab: {fileID: 0}
-  jumpLandParticlePrefab: {fileID: 0}
-  deathParticlePrefab: {fileID: 0}
-  winParticlePrefab: {fileID: 0}
---- !u!4 &9281229
+  m_EditorClassIdentifier: Assembly-CSharp::AdManager
+  menuSceneIndex: 0
+  bannerAdUnitId: ca-app-pub-3940256099942544/6300978111
+  interstitialAdUnitId: ca-app-pub-3940256099942544/1033173712
+  rewardedAdUnitId: ca-app-pub-3940256099942544/5224354917
+  interstitialCooldown: 180
+--- !u!4 &5273620
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9281227}
+  m_GameObject: {fileID: 5273618}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 493.75, y: 255.125, z: 0}
+  m_LocalPosition: {x: 320.4629, y: 382.84042, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -685,6 +678,7 @@ GameObject:
   m_Component:
   - component: {fileID: 190812081}
   - component: {fileID: 190812080}
+  - component: {fileID: 190812082}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -746,6 +740,19 @@ Transform:
   - {fileID: 944234088}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &190812082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 190812079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b588ffc08aa1697458210e4206f1bd33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PerformanceSettings
+  targetFps: 60
 --- !u!1 &514614801
 GameObject:
   m_ObjectHideFlags: 0
@@ -3640,4 +3647,4 @@ SceneRoots:
   - {fileID: 1001326401}
   - {fileID: 983973682}
   - {fileID: 190812081}
-  - {fileID: 9281229}
+  - {fileID: 5273620}

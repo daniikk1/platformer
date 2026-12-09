@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class PlayerMovement : MonoBehaviour
@@ -37,6 +38,12 @@ public class PlayerMovement : MonoBehaviour
     private MaterialPropertyBlock propBlock;
     private static readonly int DissolveAmountID = Shader.PropertyToID("_DissolveAmount");
 
+    [Header("Revive / Death UI")]
+    [SerializeField] private GameObject revivePanel;
+    [SerializeField] private Button reviveAdButton;
+    [SerializeField] private Button restartLevelButton;
+    [SerializeField] private bool allowOnlyOneRevivePerRun = true;
+
     public UnityEngine.Transform firePoint;
     public GameObject bulletPrefab;
     public float attackCooldown = 0.8f;
@@ -46,6 +53,8 @@ public class PlayerMovement : MonoBehaviour
     public int currentHealth;
     public TMPro.TextMeshProUGUI healthText;
     private bool isDead = false;
+    private bool hasUsedRevive = false;
+    private Coroutine dissolveCoroutine;
 
     private Rigidbody2D rb;
     private Animator anim;
@@ -60,6 +69,23 @@ public class PlayerMovement : MonoBehaviour
 
         currentHealth = maxHealth;
         UpdateHealthUI();
+
+        if (revivePanel != null)
+        {
+            revivePanel.SetActive(false);
+        }
+
+        if (reviveAdButton != null)
+        {
+            reviveAdButton.onClick.RemoveAllListeners();
+            reviveAdButton.onClick.AddListener(OnReviveAdButtonClicked);
+        }
+
+        if (restartLevelButton != null)
+        {
+            restartLevelButton.onClick.RemoveAllListeners();
+            restartLevelButton.onClick.AddListener(RestartCurrentLevel);
+        }
     }
 
     public void TakeDamage(int damage)
@@ -73,9 +99,9 @@ public class PlayerMovement : MonoBehaviour
 
         if (currentHealth > 0)
         {
-            if (lowHealthShake != null)
+            if (lowHealthShake != null && currentHealth == 1)
             {
-                lowHealthShake.SetLowHealthShake(currentHealth == 1);
+                lowHealthShake.TriggerLowHealthShake();
             }
 
             if (anim != null) anim.SetTrigger("Hurt");
@@ -87,7 +113,7 @@ public class PlayerMovement : MonoBehaviour
         {
             if (lowHealthShake != null)
             {
-                lowHealthShake.SetLowHealthShake(false);
+                lowHealthShake.StopShake();
             }
             Die();
         }
@@ -133,7 +159,7 @@ public class PlayerMovement : MonoBehaviour
     {
         if (lowHealthShake != null)
         {
-            lowHealthShake.SetLowHealthShake(false);
+            lowHealthShake.StopShake();
         }
 
         if (isDead) return;
@@ -147,8 +173,101 @@ public class PlayerMovement : MonoBehaviour
 
         if (anim != null) anim.SetTrigger("Die");
 
-        StartCoroutine(DissolveRoutine());
-        StartCoroutine(RestartLevelAfterDelay(2f));
+        if (dissolveCoroutine != null)
+        {
+            StopCoroutine(dissolveCoroutine);
+        }
+        dissolveCoroutine = StartCoroutine(DissolveRoutine());
+
+        OpenRevivePanel();
+    }
+
+    private void OpenRevivePanel()
+    {
+        if (revivePanel != null)
+        {
+            revivePanel.SetActive(true);
+
+            if (reviveAdButton != null)
+            {
+                bool canRevive = (!allowOnlyOneRevivePerRun || !hasUsedRevive);
+                reviveAdButton.gameObject.SetActive(canRevive);
+                reviveAdButton.interactable = canRevive;
+            }
+        }
+        else
+        {
+            StartCoroutine(RestartLevelAfterDelay(2f));
+        }
+    }
+
+    public void OnReviveAdButtonClicked()
+    {
+        if (!isDead) return;
+        if (allowOnlyOneRevivePerRun && hasUsedRevive) return;
+
+        if (AdManager.Instance != null)
+        {
+            // Награда выдаётся строго внутри callback
+            AdManager.Instance.ShowRewarded(() =>
+            {
+                ApplyReviveReward();
+            });
+        }
+        else
+        {
+            // Фолбэк, если AdManager ещё не добавлен на сцену
+            ApplyReviveReward();
+        }
+    }
+
+    private void ApplyReviveReward()
+    {
+        if (dissolveCoroutine != null)
+        {
+            StopCoroutine(dissolveCoroutine);
+            dissolveCoroutine = null;
+        }
+
+        SetDissolve(0f);
+
+        if (spriteRenderer != null)
+        {
+            Color color = spriteRenderer.color;
+            color.a = 1f;
+            spriteRenderer.color = color;
+        }
+
+        currentHealth = maxHealth;
+        UpdateHealthUI();
+
+        isDead = false;
+        hasUsedRevive = true;
+
+        if (revivePanel != null)
+        {
+            revivePanel.SetActive(false);
+        }
+
+        if (anim != null)
+        {
+            anim.ResetTrigger("Die");
+            anim.Play("SoldierIdle", 0, 0f);
+        }
+
+        StartCoroutine(InvulnerabilityRoutine());
+    }
+
+    public void RestartCurrentLevel()
+    {
+        if (revivePanel != null)
+        {
+            revivePanel.SetActive(false);
+        }
+
+        UnityEngine.SceneManagement.SceneManager.LoadScene(
+            UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
+        );
     }
 
     IEnumerator DissolveRoutine()
@@ -180,9 +299,7 @@ public class PlayerMovement : MonoBehaviour
     IEnumerator RestartLevelAfterDelay(float delay)
     {
         yield return new WaitForSeconds(delay);
-        UnityEngine.SceneManagement.SceneManager.LoadScene(
-            UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
-        );
+        RestartCurrentLevel();
     }
 
     void Update()
@@ -259,7 +376,10 @@ public class PlayerMovement : MonoBehaviour
     {
         if (prefab == null) return;
 
-        GameObject obj = Instantiate(prefab, position, Quaternion.identity);
+        GameObject obj = ObjectPool.Instance != null
+            ? ObjectPool.Instance.Get(prefab, position, Quaternion.identity)
+            : Instantiate(prefab, position, Quaternion.identity);
+
         Vector3 scale = obj.transform.localScale;
         scale.x = facingRight ? Mathf.Abs(scale.x) : -Mathf.Abs(scale.x);
         obj.transform.localScale = scale;
@@ -287,7 +407,10 @@ public class PlayerMovement : MonoBehaviour
 
         if (bulletPrefab && firePoint)
         {
-            GameObject newBullet = Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+            GameObject newBullet = ObjectPool.Instance != null
+                ? ObjectPool.Instance.Get(bulletPrefab, firePoint.position, firePoint.rotation)
+                : Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+
             Bullet bulletScript = newBullet.GetComponent<Bullet>();
             if (bulletScript != null)
             {

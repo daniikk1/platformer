@@ -1,12 +1,29 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class LevelManager : MonoBehaviour
 {
+    [Header("Level Complete UI")]
+    [SerializeField] private GameObject levelCompletePanel;
+    [SerializeField] private Button nextLevelButton;
+
     private int enemyCount;
+    private bool levelCompleted = false;
 
     void Start()
     {
+        if (levelCompletePanel != null)
+        {
+            levelCompletePanel.SetActive(false);
+        }
+
+        if (nextLevelButton != null)
+        {
+            nextLevelButton.onClick.RemoveAllListeners();
+            nextLevelButton.onClick.AddListener(OnNextLevelButtonClicked);
+        }
+
         FindAllEnemies();
     }
 
@@ -32,22 +49,27 @@ public class LevelManager : MonoBehaviour
                 }
             }
         }
-
     }
 
     public void EnemyDied()
     {
+        if (levelCompleted) return;
+
         enemyCount--;
 
         if (enemyCount <= 0)
         {
-            LoadNextLevel();
+            CompleteLevel();
         }
     }
 
-    void LoadNextLevel()
+    private void CompleteLevel()
     {
+        if (levelCompleted) return;
+        levelCompleted = true;
+
         AudioManager.Instance?.PlaySFX(AudioManager.Instance.levelWinClip, false);
+
         int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
         int nextSceneIndex = currentSceneIndex + 1;
 
@@ -62,6 +84,28 @@ public class LevelManager : MonoBehaviour
 
             SaveManager.Instance.SaveGame();
         }
+
+        if (levelCompletePanel != null)
+        {
+            levelCompletePanel.SetActive(true);
+            // Interstitial между уровнями (в AdManager проверим кулдаун >= 180 сек)
+            AdManager.Instance?.TryShowInterstitial();
+        }
+        else
+        {
+            LoadNextLevel();
+        }
+    }
+
+    public void OnNextLevelButtonClicked()
+    {
+        LoadNextLevel();
+    }
+
+    void LoadNextLevel()
+    {
+        int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+        int nextSceneIndex = currentSceneIndex + 1;
 
         if (nextSceneIndex < SceneManager.sceneCountInBuildSettings)
         {
