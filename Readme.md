@@ -1,4 +1,4 @@
-<img width="1382" height="670" alt="image" src="https://github.com/user-attachments/assets/efe09145-b5e0-41b9-bd74-c0be449c55de" /># Little Knight
+# Little Knight
 
 2D pixel-art action platformer for Android built in **Unity 6** with **C#**, **URP**, **Shader Graph**, local save system, and **Google AdMob** integration.
 
